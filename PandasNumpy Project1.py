@@ -57,7 +57,7 @@ df = pd.read_csv("netflix.csv")
 scores = df["user_rating_score"].to_numpy()
 print(scores)
 
-
+#######################################################
 
 import pandas as pd
 import numpy as np
@@ -74,3 +74,10 @@ print("TV-MA average rating:", np.mean(tvma_scores))
 print("TV-14 count:", len(tv14_scores))
 print("TV-MA count:", len(tvma_scores))
 
+#########################################################
+import pandas as pd
+
+df = pd.read_csv("netflix.csv")
+
+locationdf = df.iloc[10,2]
+print(locationdf)
